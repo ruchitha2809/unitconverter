@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "unit-converter"
+version = "0.1.0"
+description = "A beautiful unit converter web app"
+author = "Your Name <your.email@example.com>"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+Flask = "^2.3.3"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
